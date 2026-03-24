@@ -1,4 +1,4 @@
-## Bem-vindo(a) ao perfil do bernardo stein 😁
+## Bem-vindo(a) ao perfil do Bernardo stein 😁
 
  <div>
    <a href="https://github.com/bernardostein08-sudo">
